@@ -5,7 +5,8 @@
     <item>
       <title>1.0.3</title>
       <pubDate>Wed, 09 Dec 2026 08:25:30 +0000</pubDate>
-      <sparkle:version>1.0.3</sparkle:version>
+      <sparkle:version>1.0.3+4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.3-windows/MeetlyCapture-1.0.3-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12152382" type="application/octet-stream"/>
     </item>
   </channel>
