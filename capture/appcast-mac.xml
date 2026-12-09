@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Meetly Capture</title>
+    <item>
+      <title>1.0.1</title>
+      <pubDate>Wed, 09 Dec 2026 05:42:09 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.1-mac/MeetlyCapture-1.0.1-mac.zip" type="application/octet-stream" sparkle:edSignature="ad3r+a0NMX+y0AFIt6iGSp7OE8e/EsfBCD+Y5zhQB9RBA8YTAgFZFudta2NFxzHSxEeSberkx/zCRkOkpToxBw==" length="20856811"/>
+    </item>
+  </channel>
+</rss>
