@@ -3,11 +3,11 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.4</title>
-      <pubDate>Wed, 09 Dec 2026 09:12:15 +0000</pubDate>
-      <sparkle:version>1.0.4+5</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.4-windows/MeetlyCapture-1.0.4-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12151998" type="application/octet-stream"/>
+      <title>1.0.5</title>
+      <pubDate>Wed, 09 Dec 2026 09:28:51 +0000</pubDate>
+      <sparkle:version>1.0.5+6</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.5-windows/MeetlyCapture-1.0.5-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12152426" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
