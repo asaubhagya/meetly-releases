@@ -3,12 +3,12 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.9</title>
-      <pubDate>Thu, 10 Dec 2026 22:09:07 +0000</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <title>1.0.10</title>
+      <pubDate>Sat, 12 Dec 2026 07:09:37 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.9-mac/MeetlyCapture-1.0.9-mac.zip" type="application/octet-stream" sparkle:edSignature="qAcR5hywi0pXaFEHWVbL6eTzg+MKHWBqyaE7Qsko2UB9PKGS8hdjRsBVeToghPzpY9lNjccMsHIi/cTXnAlDAg==" length="20920202"/>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.10-mac/MeetlyCapture-1.0.10-mac.zip" type="application/octet-stream" sparkle:edSignature="rK367YMKTkEfdSiDrjwFr8m8a8krmn/ZccfMNuFKPU9ut2P1QJUSRT1IoMcoV9pGuKX4vEjNO1WwNhEf+9XMDg==" length="20951368"/>
     </item>
   </channel>
 </rss>
