@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.13</title>
-      <pubDate>Fri, 25 Dec 2026 07:16:33 +0000</pubDate>
-      <sparkle:version>1.0.13+14</sparkle:version>
-      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+      <title>1.0.17</title>
+      <pubDate>Sat, 26 Dec 2026 07:47:53 +0000</pubDate>
+      <sparkle:version>1.0.17+18</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
       <sparkle:criticalUpdate/>
-      <description><![CDATA[<h3>Please update before 8 January 2027.</h3><p>This version no longer deletes older recordings from your computer.</p><p>The version you have deletes recordings 30 days after they were made, also ones that never reached your phone.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.13-windows/MeetlyCapture-1.0.13-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12289378" type="application/octet-stream"/>
+      <description><![CDATA[<h3>Update to protect older recordings</h3><p>Some earlier versions can delete older recordings. This update keeps them regardless of age. For recordings without a known owner, Send is available only for the original space.</p><p>Capture also warns before stopping a quiet recording. You can attach a screenshot or file, or choose which agent conversations to save to Personal.</p><p>Includes support for the latest Codex CLI conversation format.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.17-windows/MeetlyCapture-1.0.17-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12881665" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
