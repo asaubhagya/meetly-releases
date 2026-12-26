@@ -3,14 +3,14 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.16</title>
-      <pubDate>Sat, 26 Dec 2026 07:32:12 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+      <title>1.0.17</title>
+      <pubDate>Sat, 26 Dec 2026 07:38:58 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
       <sparkle:criticalUpdate/>
-      <description><![CDATA[<h3>Update to protect older recordings</h3><p>Some earlier versions can delete older recordings. This update keeps them regardless of age. For recordings without a known owner, Send is available only for the original space.</p><p>Capture also warns before stopping a quiet recording. You can attach a screenshot or file, or choose which agent conversations to save to Personal.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.16-mac/MeetlyCapture-1.0.16-mac.zip" type="application/octet-stream" sparkle:edSignature="EgcMzbElW09e/hQDm7h42VhJyOBBlRA3mJkEPB1m0ADIlGH9HP1pAWo+UCoZdJqd8fgUvO4TmkBTAINGGq99Ag==" length="22568158"/>
+      <description><![CDATA[<h3>Update to protect older recordings</h3><p>Some earlier versions can delete older recordings. This update keeps them regardless of age. For recordings without a known owner, Send is available only for the original space.</p><p>Capture also warns before stopping a quiet recording. You can attach a screenshot or file, or choose which agent conversations to save to Personal.</p><p>Includes support for the latest Codex CLI conversation format.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.17-mac/MeetlyCapture-1.0.17-mac.zip" type="application/octet-stream" sparkle:edSignature="SMJqoDC2W21+pf0AByQ4LNAcVqqs6WiijIn/JVyH9WRu7gmb2qXe6cHxbCFNpaEWr+8WaNnldF6XorndADP1DQ==" length="22573264"/>
     </item>
   </channel>
 </rss>
