@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.23</title>
-      <pubDate>Sat, 26 Dec 2026 22:23:34 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+      <title>1.0.24</title>
+      <pubDate>Sat, 26 Dec 2026 23:15:09 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>Calls and agent chats</h3><p>After a recording ends by itself in a quiet moment, your next call is recorded as usual.</p><p>Agent chats are private to your Personal space. Commands you run yourself in Claude Code, and their output, are no longer saved with a chat. Alerts open the right chat on your phone, and a chat that can’t be saved no longer holds up the others.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.23-mac/MeetlyCapture-1.0.23-mac.zip" type="application/octet-stream" sparkle:edSignature="i50p3TvzMsUZ403hm1tmaB01Afe8PBaimAuhwRi9DB3LJPA18MUD1Y0XEAuLTF6tfL4fbdZgYGetdmgbFASbAg==" length="21986917"/>
+      <description><![CDATA[<h3>Agent alerts you can open</h3><p>Your phone hears about a new agent session once your first prompt is saved, so there is something to read when you tap. Runs started by a script no longer announce themselves. Questions and approvals still come at once.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.24-mac/MeetlyCapture-1.0.24-mac.zip" type="application/octet-stream" sparkle:edSignature="IdrgFbXXaH/KEqM67+Jxqj5HqvTTV0hzpxLi4122cK5WEWIJIpGiiXWVpP9BlXIJD0ahYFmW8XH4P3FGe6D6Ag==" length="21985972"/>
     </item>
   </channel>
 </rss>
