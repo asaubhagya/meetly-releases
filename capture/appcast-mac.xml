@@ -3,14 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.17</title>
-      <pubDate>Sat, 26 Dec 2026 07:38:58 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <title>1.0.18</title>
+      <pubDate>Sat, 26 Dec 2026 08:55:34 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <sparkle:criticalUpdate/>
-      <description><![CDATA[<h3>Update to protect older recordings</h3><p>Some earlier versions can delete older recordings. This update keeps them regardless of age. For recordings without a known owner, Send is available only for the original space.</p><p>Capture also warns before stopping a quiet recording. You can attach a screenshot or file, or choose which agent conversations to save to Personal.</p><p>Includes support for the latest Codex CLI conversation format.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.17-mac/MeetlyCapture-1.0.17-mac.zip" type="application/octet-stream" sparkle:edSignature="SMJqoDC2W21+pf0AByQ4LNAcVqqs6WiijIn/JVyH9WRu7gmb2qXe6cHxbCFNpaEWr+8WaNnldF6XorndADP1DQ==" length="22573264"/>
+      <description><![CDATA[<h3>Agent Inbox</h3><p>Turn on Agent conversations to sync new prompts and replies from supported local agents to Personal. Choose which agents to include and whether to show chats in the main feed. Tool activity is optional. Web chats require a separate extension and helper.</p><p>This update also retains the protections for older recordings introduced in 1.0.17.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.18-mac/MeetlyCapture-1.0.18-mac.zip" type="application/octet-stream" sparkle:edSignature="iQdOAt2W3ryriFdUjuXGYxsXpP1kL4G7P+JqKHmapi4QsCx/XxtRV85Fd6oc6dHh1kzc+XFmBZcTB3cXYi6SAA==" length="21858523"/>
     </item>
   </channel>
 </rss>
