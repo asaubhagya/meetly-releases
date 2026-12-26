@@ -3,12 +3,12 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.18</title>
-      <pubDate>Sat, 26 Dec 2026 08:59:10 +0000</pubDate>
-      <sparkle:version>1.0.18+19</sparkle:version>
-      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
-      <description><![CDATA[<h3>Agent Inbox</h3><p>Turn on Agent conversations to sync new prompts and replies from supported local agents to Personal. Choose which agents to include and whether to show chats in the main feed. Tool activity is optional. Web chats require a separate extension and helper.</p><p>This update also retains the protections for older recordings introduced in 1.0.17.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.18-windows/MeetlyCapture-1.0.18-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12868587" type="application/octet-stream"/>
+      <title>1.0.19</title>
+      <pubDate>Sat, 26 Dec 2026 10:30:47 +0000</pubDate>
+      <sparkle:version>1.0.19+20</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <description><![CDATA[<h3>Agent conversations</h3><p>Capture listens for requests from supported agents while you work. See recent browser connections in Settings. New conversations start in Personal. Move a thread on your updated phone to choose where future messages go.</p><p>Web chats and permission hooks need the separate helper. Enable agent alerts on your phone for notifications.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.19-windows/MeetlyCapture-1.0.19-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="12885084" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
