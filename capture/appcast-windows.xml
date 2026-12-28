@@ -3,12 +3,12 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.26</title>
-      <pubDate>Mon, 28 Dec 2026 14:32:22 +0000</pubDate>
-      <sparkle:version>1.0.26+27</sparkle:version>
-      <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
-      <description><![CDATA[<p>Simpler settings and clearer update status. On Mac, allow screenshots during setup. After a permission restart, Capture can continue a manual recording in a new take while its recording lock is still active.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.26-windows/MeetlyCapture-1.0.26-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="18107110" type="application/octet-stream"/>
+      <title>1.0.27</title>
+      <pubDate>Mon, 28 Dec 2026 22:54:56 +0000</pubDate>
+      <sparkle:version>1.0.27+28</sparkle:version>
+      <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
+      <description><![CDATA[<p>Capture rechecks recording warnings and can remember time spent on selected documents. On Mac, restart to finish a downloaded update and set up the optional Chrome preview.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.27-windows/MeetlyCapture-1.0.27-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="13019637" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
