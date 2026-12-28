@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.25</title>
-      <pubDate>Mon, 28 Dec 2026 13:36:33 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
+      <title>1.0.26</title>
+      <pubDate>Mon, 28 Dec 2026 14:28:38 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>Know what you captured</h3><p>See filenames and times during a call. Search your library and jump to a passage in a local transcript. The optional speech model downloads once (239 MB).</p><p>Capture checks for other recordings on your account before starting. Stay connected. If Capture loses the recording lock, it stops and saves your audio.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.25-mac/MeetlyCapture-1.0.25-mac.zip" type="application/octet-stream" sparkle:edSignature="c7Ix0KhbZ2d9bDQ/+m4BHMp8FEig90MPx63BxgbgA2SUrzv5yzqq6/1BF47/8uqYyZiMvw12nH69Ps90Q5NcBA==" length="41685556"/>
+      <description><![CDATA[<p>Simpler settings and clearer update status. On Mac, allow screenshots during setup. After a permission restart, Capture can continue a manual recording in a new take while its recording lock is still active.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.26-mac/MeetlyCapture-1.0.26-mac.zip" type="application/octet-stream" sparkle:edSignature="skmz/4X8MC4z7ldp9uszgj231FbRWcNwaSBN60m8NA3mqYenStV0cW1D+BwCscbgGjMTrc3K/zfYiAqreOrLDw==" length="41053443"/>
     </item>
   </channel>
 </rss>
