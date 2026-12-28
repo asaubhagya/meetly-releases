@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.24</title>
-      <pubDate>Sat, 26 Dec 2026 23:15:09 +0000</pubDate>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
+      <title>1.0.25</title>
+      <pubDate>Mon, 28 Dec 2026 13:36:33 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h3>Agent alerts you can open</h3><p>Your phone hears about a new agent session once your first prompt is saved, so there is something to read when you tap. Runs started by a script no longer announce themselves. Questions and approvals still come at once.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.24-mac/MeetlyCapture-1.0.24-mac.zip" type="application/octet-stream" sparkle:edSignature="IdrgFbXXaH/KEqM67+Jxqj5HqvTTV0hzpxLi4122cK5WEWIJIpGiiXWVpP9BlXIJD0ahYFmW8XH4P3FGe6D6Ag==" length="21985972"/>
+      <description><![CDATA[<h3>Know what you captured</h3><p>See filenames and times during a call. Search your library and jump to a passage in a local transcript. The optional speech model downloads once (239 MB).</p><p>Capture checks for other recordings on your account before starting. Stay connected. If Capture loses the recording lock, it stops and saves your audio.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.25-mac/MeetlyCapture-1.0.25-mac.zip" type="application/octet-stream" sparkle:edSignature="c7Ix0KhbZ2d9bDQ/+m4BHMp8FEig90MPx63BxgbgA2SUrzv5yzqq6/1BF47/8uqYyZiMvw12nH69Ps90Q5NcBA==" length="41685556"/>
     </item>
   </channel>
 </rss>
