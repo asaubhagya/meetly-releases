@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.33</title>
-      <pubDate>Tue, 29 Dec 2026 12:27:07 +0000</pubDate>
-      <sparkle:version>34</sparkle:version>
-      <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
+      <title>1.0.34</title>
+      <pubDate>Tue, 29 Dec 2026 13:55:45 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Recall can note how long you use each app, by name only. It is off until you turn it on, stays on this Mac unless you choose to sync it, and leaves out the apps you name.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.33-mac/MeetlyCapture-1.0.33-mac.zip" type="application/octet-stream" sparkle:edSignature="2Yude/fX03Kof0CKE+DIFM4i3pmpIfwGRLsI/Re/gFS1CBSWS2GPk/r4U5S+toQv1D43ZvG2L6yaG9AW+f09CA==" length="22474957"/>
+      <description><![CDATA[<p>The Chrome extension stays signed in after Chrome restarts or updates. App time notices a switch between apps at once. More public articles are saved, and private pages still are not.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.34-mac/MeetlyCapture-1.0.34-mac.zip" type="application/octet-stream" sparkle:edSignature="Ap6A8VAZ3K6p+V656AbVqKrn+E/5kRC7s7KL1ppMKYjN/i3fY0gidA2mSSr+FQs3cC2nT7w2uryHOGxQdZEkBA==" length="22477875"/>
     </item>
   </channel>
 </rss>
