@@ -3,12 +3,12 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.31</title>
-      <pubDate>Tue, 29 Dec 2026 04:52:26 +0000</pubDate>
-      <sparkle:version>1.0.31+32</sparkle:version>
-      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
-      <description><![CDATA[<p>Chrome setup now handles older Meetly helpers. In Settings, choose Meetly for Chrome to switch to the new preview. Sign in once after switching.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.31-windows/MeetlyCapture-1.0.31-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="15197948" type="application/octet-stream"/>
+      <title>1.0.32</title>
+      <pubDate>Tue, 29 Dec 2026 07:56:32 +0000</pubDate>
+      <sparkle:version>1.0.32+33</sparkle:version>
+      <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
+      <description><![CDATA[<p>Meetly now adapts to light and dark backgrounds automatically. Appearance controls have been removed from Capture.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.32-windows/MeetlyCapture-1.0.32-setup.exe" sparkle:os="windows" sparkle:installerArguments="/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG" length="15180220" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
