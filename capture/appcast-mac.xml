@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.32</title>
-      <pubDate>Tue, 29 Dec 2026 07:46:27 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
+      <title>1.0.33</title>
+      <pubDate>Tue, 29 Dec 2026 12:27:07 +0000</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Meetly now adapts to light and dark backgrounds automatically. Appearance controls have been removed from Capture.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.32-mac/MeetlyCapture-1.0.32-mac.zip" type="application/octet-stream" sparkle:edSignature="+U+eZFjGf9U1RiQ5pxOfZX5c5vYEFOPCVIxFSf24HxQD0pZAMvMWWkUeGuj9/YsiMFLwTu4PbLjpTDg8csXnBA==" length="22435607"/>
+      <description><![CDATA[<p>Recall can note how long you use each app, by name only. It is off until you turn it on, stays on this Mac unless you choose to sync it, and leaves out the apps you name.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.33-mac/MeetlyCapture-1.0.33-mac.zip" type="application/octet-stream" sparkle:edSignature="2Yude/fX03Kof0CKE+DIFM4i3pmpIfwGRLsI/Re/gFS1CBSWS2GPk/r4U5S+toQv1D43ZvG2L6yaG9AW+f09CA==" length="22474957"/>
     </item>
   </channel>
 </rss>
