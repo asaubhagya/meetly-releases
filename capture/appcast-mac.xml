@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.27</title>
-      <pubDate>Mon, 28 Dec 2026 22:51:20 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
+      <title>1.0.29</title>
+      <pubDate>Tue, 29 Dec 2026 01:48:22 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Capture rechecks recording warnings and can remember time spent on selected documents. On Mac, restart to finish a downloaded update and set up the optional Chrome preview.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.27-mac/MeetlyCapture-1.0.27-mac.zip" type="application/octet-stream" sparkle:edSignature="Qv4sdtwE32jU4Od/LTGgW/baTQVVKMNDr3bVlapssvTMeRHU8Qqe0LxP/a444Xk4UZsUIXQq6u3OidFZn6FlDg==" length="23027238"/>
+      <description><![CDATA[<p>Find Recall in Settings. Pause from the menu, check Chrome connectivity, and review recent captures under Recall.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.29-mac/MeetlyCapture-1.0.29-mac.zip" type="application/octet-stream" sparkle:edSignature="TlWcFQ5yjgXpe2Cbfco1vjaCldSQnQ8BTfakSPNlm/uvIY/zc2iTA3TV8hG+mRAwShIV/vTmjN4e6BszDZ4FBw==" length="22407405"/>
     </item>
   </channel>
 </rss>
