@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.31</title>
-      <pubDate>Tue, 29 Dec 2026 04:48:07 +0000</pubDate>
-      <sparkle:version>32</sparkle:version>
-      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+      <title>1.0.32</title>
+      <pubDate>Tue, 29 Dec 2026 07:46:27 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Chrome setup now handles older Meetly helpers. In Settings, choose Meetly for Chrome to switch to the new preview. Sign in once after switching.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.31-mac/MeetlyCapture-1.0.31-mac.zip" type="application/octet-stream" sparkle:edSignature="4NTRb1oexviEjYuDfKgynTit3Bvj6ZxyTRIKQ4WzbMgWvgtQJYJG95kaI+OFfRAm8g0BMWowdEAaKPabsppVAQ==" length="22482586"/>
+      <description><![CDATA[<p>Meetly now adapts to light and dark backgrounds automatically. Appearance controls have been removed from Capture.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.32-mac/MeetlyCapture-1.0.32-mac.zip" type="application/octet-stream" sparkle:edSignature="+U+eZFjGf9U1RiQ5pxOfZX5c5vYEFOPCVIxFSf24HxQD0pZAMvMWWkUeGuj9/YsiMFLwTu4PbLjpTDg8csXnBA==" length="22435607"/>
     </item>
   </channel>
 </rss>
