@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.35</title>
-      <pubDate>Tue, 29 Dec 2026 21:05:10 +0000</pubDate>
-      <sparkle:version>37</sparkle:version>
-      <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+      <title>1.0.39</title>
+      <pubDate>Wed, 30 Dec 2026 22:48:39 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Turn this computer and its browser on or off from your phone, and choose there what is left out. One switch stays on the computer.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.35-mac/MeetlyCapture-1.0.35-mac.zip" type="application/octet-stream" sparkle:edSignature="fTPZwASqlT9/kJzGoLaM6DmvYRF5VC+H8FZncTJb8Z8HY2m/6HPbPT/HQmvgURGRErOiWPEXFLvfSHbpUE68Bw==" length="22483177"/>
+      <description><![CDATA[<p>One simple window for the Chrome plugin, and its switches stay the way you set them. No dot in the menu bar. Your phone shows at once when this Mac or an agent is at work, and tells you when an agent needs you.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.39-mac/MeetlyCapture-1.0.39-mac.zip" type="application/octet-stream" sparkle:edSignature="NIXey9DEx8pkkyyxUPeZy9g/ITx29uFmaZeUN7682v11lhAHw7ezw1b2+d/6vRVwzDIDNqgra3FBvk/cIUP/BA==" length="22698894"/>
     </item>
   </channel>
 </rss>
