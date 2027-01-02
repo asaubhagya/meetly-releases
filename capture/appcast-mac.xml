@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.41</title>
-      <pubDate>Sat, 02 Jan 2027 12:03:45 +0000</pubDate>
-      <sparkle:version>43</sparkle:version>
-      <sparkle:shortVersionString>1.0.41</sparkle:shortVersionString>
+      <title>1.0.42</title>
+      <pubDate>Sat, 02 Jan 2027 13:15:29 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p><b>While it records.</b> The screenshot shortcut puts the picture into the conversation at that moment. Drag an area, or press Return for the whole window. Nothing opens: a small pill says it is kept, and a tap takes it back. Copy a link, and the pill offers to keep it.</p><p><b>In the browser.</b> Keep a link, a highlight or a picture from the page in front, when you ask. Pages you visit keeps the link and title only. Press Reload on Meetly in the browser’s Extensions page once.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.41-mac/MeetlyCapture-1.0.41-mac.zip" type="application/octet-stream" sparkle:edSignature="VoCJdn0GWuhiT/gZ+oNeKoelae7EywSum7A6K/sBHOWq//TS+MWLmwa0UkvS/oXI9YzoNTFdaqaau/HYQlLQAg==" length="23096828"/>
+      <description><![CDATA[<p><b>Browsers, clearer.</b> The menu has one big button, Start recording. Below it, and in Settings, you see which browsers are on. Setup opens the browser’s Extensions page for you.</p><p><b>In the browser.</b> While a link, a highlight or a picture is being kept, its button shows it. Signing in with Google or Apple in Safari takes you back to your page.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.42-mac/MeetlyCapture-1.0.42-mac.zip" type="application/octet-stream" sparkle:edSignature="xqPlmDEsfceUtWp/ah7kq78jMDw8rzWKZw/BriVToZv63UHoLkShXWF73rgNYuPr28ybEN+D6UTpyYrsaCLyDA==" length="23120649"/>
     </item>
   </channel>
 </rss>
