@@ -3,13 +3,13 @@
   <channel>
     <title>Meetly Capture</title>
     <item>
-      <title>1.0.40</title>
-      <pubDate>Fri, 01 Jan 2027 08:45:21 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
-      <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
+      <title>1.0.41</title>
+      <pubDate>Sat, 02 Jan 2027 12:03:45 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.0.41</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Choose Set up browsers for Chrome, Edge, Brave or, on Mac, Safari. The browser preview saves eligible web addresses and foreground time after you opt in. It skips private tabs.</p><p>Reload the extension in each profile and sign in again if prompted. This replaces the previous history, web chat and browser recording tools. Safari requires Google Drive. Timing display requires a compatible Meetly phone build.</p>]]></description>
-      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.40-mac/MeetlyCapture-1.0.40-mac.zip" type="application/octet-stream" sparkle:edSignature="ic3HXnYLR4EMo3+iXkV8m6t63psNa/C/H9Y8dD7j/abFZxllqFAYZPTOQir0YUCqGtPqMiWpH7i7s36u/mzoCA==" length="22926110"/>
+      <description><![CDATA[<p><b>While it records.</b> The screenshot shortcut puts the picture into the conversation at that moment. Drag an area, or press Return for the whole window. Nothing opens: a small pill says it is kept, and a tap takes it back. Copy a link, and the pill offers to keep it.</p><p><b>In the browser.</b> Keep a link, a highlight or a picture from the page in front, when you ask. Pages you visit keeps the link and title only. Press Reload on Meetly in the browser’s Extensions page once.</p>]]></description>
+      <enclosure url="https://github.com/asaubhagya/meetly-releases/releases/download/capture-v1.0.41-mac/MeetlyCapture-1.0.41-mac.zip" type="application/octet-stream" sparkle:edSignature="VoCJdn0GWuhiT/gZ+oNeKoelae7EywSum7A6K/sBHOWq//TS+MWLmwa0UkvS/oXI9YzoNTFdaqaau/HYQlLQAg==" length="23096828"/>
     </item>
   </channel>
 </rss>
